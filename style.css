@@ -1,0 +1,96 @@
+ body {
+    background-image: url("C:\\Users\\heena\\OneDrive\\Desktop\\mini_project\\modified\\images\\abc.png"); /* Relative path to your image */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: Arial, sans-serif;
+    position: relative;
+    margin: 0;
+    padding: 0;
+    height: 100vh; /* Ensures the background covers the full viewport height */
+    width: 100%; /* Ensures the background covers the full viewport width */
+}
+
+#game-container {
+    background-color: rgba(101, 189, 101, 0.9); /* Adding opacity to make the background image visible */
+    background-image: url("C:\\Users\\heena\\OneDrive\\Desktop\\mini_project\\modified\\images\\OIP (4).jpg"); /* Replace with the path to your image */
+    background-size: cover; /* Ensures the image covers the entire container */
+    background-position: center; /* Centers the image */
+    padding: 140px;
+    margin: 50px auto;
+    max-width: 600px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+
+#player-mode-selection, #color-selection, #rules, #winner-popup {
+    margin-top: 20px;
+}
+
+#player-mode-selection button, #color-select-button, #start-button, #back-button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    background-color: #9b1212;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#back-button {
+    background-color: #ff4136; /* Different color for back button */
+}
+
+#board {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    grid-gap: 5px;
+}
+
+.cell {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid black;
+}
+
+#developer-info {
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgb(234, 223, 231);
+    padding: 5px 10px;
+    border: 1px solid rgb(88, 22, 22);
+    border-radius: 5px;
+}
+
+#winner-popup {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    display: none;
+}
+
+#winner-popup button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    background-color: #0074d9;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#winner-popup button:hover {
+    background-color: #0056b3;
+}

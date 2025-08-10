@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Count OF FIVE</title>
+    <link rel="stylesheet" href="style.css"> <!-- Link to your CSS file -->
+</head>
+<body>
+    <div id="game-container">
+        <div id="developer-info">
+            <h2>Developed by AYESHA, HAMZA, HIRAN, HEENA</h2>
+        </div>
+        <h1>Count OF FIVE</h1>
+        <div id="player-mode-selection" style="display: block;">
+            <h2>Select Number of Players</h2>
+            <button onclick="selectPlayerMode(2)">2 Players</button>
+            <button onclick="selectPlayerMode(4)">4 Players</button>
+        </div>
+        <div id="color-selection" style="display: none;">
+            <h2>Select Colors and Names</h2>
+            <div>
+                <label for="player1-name">Player 1 Name:</label>
+                <input type="text" id="player1-name" value="Player 1">
+                <label for="player1-color">Player 1 Color:</label>
+                <input type="color" id="player1-color" value="#ff4136"> <!-- Red color by default -->
+            </div>
+            <div>
+                <label for="player2-name">Player 2 Name:</label>
+                <input type="text" id="player2-name" value="Player 2">
+                <label for="player2-color">Player 2 Color:</label>
+                <input type="color" id="player2-color" value="#0074d9"> <!-- Blue color by default -->
+            </div>
+            <div id="player3-container" style="display: none;">
+                <label for="player3-name">Player 3 Name:</label>
+                <input type="text" id="player3-name" value="Player 3">
+                <label for="player3-color">Player 3 Color:</label>
+                <input type="color" id="player3-color" value="#2ecc71"> <!-- Green color by default -->
+            </div>
+            <div id="player4-container" style="display: none;">
+                <label for="player4-name">Player 4 Name:</label>
+                <input type="text" id="player4-name" value="Player 4">
+                <label for="player4-color">Player 4 Color:</label>
+                <input type="color" id="player4-color" value="#f39c12"> <!-- Orange color by default -->
+            </div>
+            <button id="back-button" onclick="backToPlayerMode()">Back</button>
+            <button id="color-select-button" onclick="selectColors()">NEXT</button>
+        </div>
+        <div id="rules" style="display: none;">
+            <h2>Rules</h2>
+            <p>This is a game where players take turns to drop colored discs into a 10x10 grid. The first player to get five discs in a row, either horizontally, vertically, or diagonally, wins the game.</p>
+        </div>
+        <button id="start-button" onclick="startGame()" style="display: none;">Start Game</button>
+        <div id="board"></div>
+        <div id="winner-popup" style="display: none;">
+            <div>
+                <h2 id="winner-text"></h2>
+                <button onclick="resetGame()">Play Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
